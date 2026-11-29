@@ -39,7 +39,7 @@ const criarAnaliseFeedback = async (req, res) => {
     `;
 
     const respostaIA = await ai.models.generateContent({
-      model: 'gemini-3.6-flash',
+      model: 'gemini-3.5-flash-lite',
       contents: instrucaoPrompt
     });
 
